@@ -277,6 +277,7 @@ Keep your syntax razor-sharp.
 
 Fresh plasma from the community.
 
+- [blood-earcut](https://github.com/lassenordahl/blood-earcut) - Polygon triangulation library, with holes, 3D polygons, and extrusion into meshes.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
