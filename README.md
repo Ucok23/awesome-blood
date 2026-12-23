@@ -281,6 +281,7 @@ Fresh plasma from the community.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
+- [bloodvh](https://github.com/lassenordahl/bloodvh) - Mesh BVH library for raycasts, mouse picking, closest points, and collision tests.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - High-throughput CommonMark-to-HTML parser written in Blood (1.6 GB/s single-core).
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
 
