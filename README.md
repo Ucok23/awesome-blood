@@ -282,6 +282,7 @@ Fresh plasma from the community.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
+- [blood-raft](https://github.com/AnonJon/blood-raft) - Raft consensus that keeps the same list of entries on several servers.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
 - [blood-web](https://github.com/adonm/blood-web) - Web engine packages for HTML, CSS, layout, paint, and JavaScript, with an embeddable headless browser.
 - [blood-woff](https://github.com/adonm/blood-woff) - WOFF 1.0 and WOFF 2.0 web font decoder.
