@@ -290,6 +290,7 @@ Fresh plasma from the community.
 - [fibrin](https://tangled.org/rockorager.dev/fibrin) - HarfBuzz-compatible OpenType text shaping library written in Blood.
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
 - [ichor (pc-style)](https://github.com/pc-style/ichor) - GPU-accelerated native UI framework for macOS with text editing, lists, menus, and VoiceOver support.
+- [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library with every method and type, long polling, webhooks, and files.
 
 ## Community Applications & CLI Tools
 
