@@ -302,6 +302,7 @@ Real software built in Blood.
 - [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [rhumb-tiler](https://github.com/swork1/rhumb-tiler) - Fast vector tile builder written in Blood.
+- [systole](https://github.com/GabrielCoelhoCruz/systole) - Native macOS player for Spotify, Audius and local files, with timed lyrics and a menu bar player, written in Blood.
 
 ## Games & Demos
 
