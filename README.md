@@ -282,6 +282,7 @@ Fresh plasma from the community.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - High-throughput CommonMark-to-HTML parser written in Blood (1.6 GB/s single-core).
+- [dreyri](https://github.com/aoprisan/dreyri) - Experimental framework for live web apps in the style of Elm, run on the server and kept in sync in every open tab.
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
 
 ## Community Applications & CLI Tools
