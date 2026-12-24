@@ -279,6 +279,7 @@ Keep your syntax razor-sharp.
 
 Fresh plasma from the community.
 
+- [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli encoder with levels 0 to 11, streams, and dictionaries, also usable as a C library.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
