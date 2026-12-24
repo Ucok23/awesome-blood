@@ -243,6 +243,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [BTaffy](https://github.com/six-tech/BTaffy) - Port of the Taffy CSS layout engine to Blood with Flexbox, Grid, Block, and Float.
 - [Crimson](https://github.com/mikketa/Crimson) - Unofficial early-stage port of Minecraft: Java Edition 26.3 to Blood.
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
+- [paint2blood](https://github.com/haalp/paint2blood) - Tool written in Blood that ports pure Python, Go, TypeScript, and Rust functions, checks each against the original, and benchmarks both.
 - [pgood](https://github.com/eeeebbbbrrrr/pgood) - Framework and tooling for writing PostgreSQL extensions in Blood.
 - [transfusion](https://github.com/AfkaraLP/transfusion) - Blood, sweat & Rust: an unofficial interpreter, linker, and WebAssembly compiler that runs public Blood projects.
 
