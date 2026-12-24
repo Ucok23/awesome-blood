@@ -238,6 +238,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [blood-metal](https://github.com/0xZKnw/blood-metal) - Zero-unsafe typed Apple Metal compute bindings for Blood with C ABI, Rust/Python bridges, and GEMV roofline benchmarks.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted short-code peer-to-peer file transfer written in Blood with a lightweight Rust desktop window.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
+- [blu](https://github.com/cortesi/blu) - An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine.
 - [boodle](https://github.com/crqch/boodle) - Terminal client for Moodle ported from Noodle into Blood.
 - [Crimson](https://github.com/mikketa/Crimson) - Unofficial early-stage port of Minecraft: Java Edition 26.3 to Blood.
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
