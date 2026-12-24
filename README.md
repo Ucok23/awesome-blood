@@ -280,6 +280,7 @@ Fresh plasma from the community.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
+- [bloodbORM](https://github.com/pabloprx/bloodborm) - Experimental SQLite schema migrations generated from Blood structs.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - High-throughput CommonMark-to-HTML parser written in Blood (1.6 GB/s single-core).
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
