@@ -279,6 +279,7 @@ Keep your syntax razor-sharp.
 
 Fresh plasma from the community.
 
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
