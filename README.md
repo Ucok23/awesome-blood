@@ -240,6 +240,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
 - [bloodbuzz](https://github.com/jpowersdev/bloodbuzz) - Port of the HarfBuzz OpenType and AAT text shaping engine to Blood, for native and WebAssembly.
 - [boodle](https://github.com/crqch/boodle) - Terminal client for Moodle ported from Noodle into Blood.
+- [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken.
 - [BTaffy](https://github.com/six-tech/BTaffy) - Port of the Taffy CSS layout engine to Blood with Flexbox, Grid, Block, and Float.
 - [Crimson](https://github.com/mikketa/Crimson) - Unofficial early-stage port of Minecraft: Java Edition 26.3 to Blood.
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
