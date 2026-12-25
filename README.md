@@ -296,6 +296,7 @@ Fresh plasma from the community.
 Real software built in Blood.
 
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor written in Blood.
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, a port of actionlint, written in Blood.
 - [blood-etch](https://github.com/OneNoted/blood-etch) - Printed circuit board (PCB) design workshop written in Blood.
 - [blood-farad](https://github.com/OneNoted/blood-farad) - Analog circuit simulator written in Blood.
 - [blood-galley](https://github.com/OneNoted/blood-galley) - Plain-text to PDF typesetter with footnotes, tables, indexes, forms, and booklet printing.
