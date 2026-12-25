@@ -300,6 +300,7 @@ Real software built in Blood.
 - [blood-farad](https://github.com/OneNoted/blood-farad) - Analog circuit simulator written in Blood.
 - [blood-galley](https://github.com/OneNoted/blood-galley) - Plain-text to PDF typesetter with footnotes, tables, indexes, forms, and booklet printing.
 - [blood-groove](https://github.com/OneNoted/blood-groove) - Lossless audio workstation and FLAC inspector written in Blood.
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) - Dockerfile linter with 51 of hadolint's rules, written in Blood.
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Keyboard launcher for macOS written in Blood.
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) - Public transport timetable and trip planner written in Blood.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
