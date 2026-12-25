@@ -301,6 +301,7 @@ Real software built in Blood.
 - [blood-galley](https://github.com/OneNoted/blood-galley) - Plain-text to PDF typesetter with footnotes, tables, indexes, forms, and booklet printing.
 - [blood-groove](https://github.com/OneNoted/blood-groove) - Lossless audio workstation and FLAC inspector written in Blood.
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Keyboard launcher for macOS written in Blood.
+- [blood-load](https://github.com/yuseferi/blood-load) - HTTP load tester that reports requests per second, latency percentiles, and errors, written in Blood.
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) - Public transport timetable and trip planner written in Blood.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
 - [eda](https://github.com/ashaney/eda) - Miller-columns terminal file manager written in Blood.
