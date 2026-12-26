@@ -250,6 +250,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 
 Languages, REPLs, parsers, and workbenches built to poke at the bloodstream.
 
+- [blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmark harness for Blood with cross-language byte-identical output checks.
 - [blood-hearth](https://github.com/OneNoted/blood-hearth) - WebAssembly workbench written in Blood.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Unofficial interactive REPL for the Blood language.
 - [blood-shuttle](https://github.com/OneNoted/blood-shuttle) - Grammar toolkit and parser generator written in Blood.
