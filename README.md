@@ -254,6 +254,7 @@ Languages, REPLs, parsers, and workbenches built to poke at the bloodstream.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Unofficial interactive REPL for the Blood language.
 - [blood-shuttle](https://github.com/OneNoted/blood-shuttle) - Grammar toolkit and parser generator written in Blood.
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) - Scripting language with a bytecode compiler, stack machine, and diagnostics written in Blood.
+- [blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and Node.js runtime checks for Blood.
 
 ## Editor & IDE Support
 
