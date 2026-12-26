@@ -307,6 +307,7 @@ Real software built in Blood.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Multi-core and GPU-accelerated Smith-Waterman DNA/protein sequence search and alignment tool for macOS, written in Blood.
 - [hemadoc](https://github.com/rbobillot/hemadoc) - Drop-in documentation site generator with themes and source-linked snippets, written in Blood.
 - [hemogram](https://github.com/AmanoTeam/hemogram) - Experimental Telegram MTProto client written in Blood.
+- [LeakCheck](https://github.com/build-on-blood/bloodline) - Scans a document for secrets before it goes out, reporting line, kind, and column — never the secret itself.
 - [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [rhumb-tiler](https://github.com/swork1/rhumb-tiler) - Fast vector tile builder written in Blood.
