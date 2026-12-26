@@ -336,6 +336,7 @@ Find fellow donors, builders, and bug hunters.
 
 - [Anomaly on GitHub](https://github.com/anomalyco) - Organization behind Blood, OpenCode, Rune, Thorn, and Tear.
 - [Blood Issue Tracker](https://github.com/anomalyco/blood/issues) - Official bug reports, language proposals, and roadmap discussions.
+- [blood-skills](https://github.com/build-on-blood/blood-skills) - Coding-agent skills for writing, gating, and verifying Blood projects.
 
 ## Drop Your Blood
 
