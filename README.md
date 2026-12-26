@@ -238,7 +238,9 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [blood-metal](https://github.com/0xZKnw/blood-metal) - Zero-unsafe typed Apple Metal compute bindings for Blood with C ABI, Rust/Python bridges, and GEMV roofline benchmarks.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted short-code peer-to-peer file transfer written in Blood with a lightweight Rust desktop window.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
+- [bloodbuzz](https://github.com/jpowersdev/bloodbuzz) - Port of the HarfBuzz OpenType and AAT text shaping engine to Blood, for native and WebAssembly.
 - [boodle](https://github.com/crqch/boodle) - Terminal client for Moodle ported from Noodle into Blood.
+- [BTaffy](https://github.com/six-tech/BTaffy) - Port of the Taffy CSS layout engine to Blood with Flexbox, Grid, Block, and Float.
 - [Crimson](https://github.com/mikketa/Crimson) - Unofficial early-stage port of Minecraft: Java Edition 26.3 to Blood.
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
 - [pgood](https://github.com/eeeebbbbrrrr/pgood) - Framework and tooling for writing PostgreSQL extensions in Blood.
@@ -277,13 +279,18 @@ Keep your syntax razor-sharp.
 
 Fresh plasma from the community.
 
+- [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - Interactive showcase gallery of Blood's `ui.kit` components.
+- [blood-web](https://github.com/adonm/blood-web) - Web engine packages for HTML, CSS, layout, paint, and JavaScript, with an embeddable headless browser.
+- [blood-woff](https://github.com/adonm/blood-woff) - WOFF 1.0 and WOFF 2.0 web font decoder.
 - [bloodrdp](https://github.com/orkuhh/bloodrdp) - Fast RDP client library written in Blood.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - High-throughput CommonMark-to-HTML parser written in Blood (1.6 GB/s single-core).
+- [fibrin](https://tangled.org/rockorager.dev/fibrin) - HarfBuzz-compatible OpenType text shaping library written in Blood.
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
+- [ichor (pc-style)](https://github.com/pc-style/ichor) - GPU-accelerated native UI framework for macOS with text editing, lists, menus, and VoiceOver support.
 
 ## Community Applications & CLI Tools
 
@@ -292,6 +299,7 @@ Real software built in Blood.
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor written in Blood.
 - [blood-etch](https://github.com/OneNoted/blood-etch) - Printed circuit board (PCB) design workshop written in Blood.
 - [blood-farad](https://github.com/OneNoted/blood-farad) - Analog circuit simulator written in Blood.
+- [blood-galley](https://github.com/OneNoted/blood-galley) - Plain-text to PDF typesetter with footnotes, tables, indexes, forms, and booklet printing.
 - [blood-groove](https://github.com/OneNoted/blood-groove) - Lossless audio workstation and FLAC inspector written in Blood.
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Keyboard launcher for macOS written in Blood.
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) - Public transport timetable and trip planner written in Blood.
@@ -303,6 +311,8 @@ Real software built in Blood.
 - [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [rhumb-tiler](https://github.com/swork1/rhumb-tiler) - Fast vector tile builder written in Blood.
+- [sangria](https://github.com/Nsttt/sangria) - PDF renderer with its own parser, fonts, image codecs, and rasterizer.
+- [vixen](https://github.com/adonm/vixen) - Multi-process web browser written in Blood on top of `blood-web`.
 
 ## Games & Demos
 
