@@ -318,6 +318,7 @@ Real software built in Blood.
 Playful experiments, fluid sims, and literal drops of blood for mines.
 
 - [blood-tests](https://github.com/jakedowns/blood-tests) - Small Blood demos including a WebAssembly `bad-apple-liquid` fluid simulation.
+- [blooddoom](https://github.com/ilyasakin/blooddoom) - DOOM .wad engine from scratch in pure Blood targeting native ANSI terminals and 294 KB zero-import WebAssembly.
 - [bloodsweeper](https://github.com/luiscleto/bloodsweeper) - Minesweeper with a no-guess assist and drops of blood for mines, written entirely in Blood (UI included).
 - [playdate-blood](https://github.com/kubukoz/playdate-blood) - Bloodstream, a Playdate handheld game written in Blood.
 
