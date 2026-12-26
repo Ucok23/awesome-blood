@@ -302,6 +302,7 @@ Real software built in Blood.
 - [blood-groove](https://github.com/OneNoted/blood-groove) - Lossless audio workstation and FLAC inspector written in Blood.
 - [blood-launcher](https://github.com/davidpdrsn/blood-launcher) - Keyboard launcher for macOS written in Blood.
 - [blood-nightjar](https://github.com/OneNoted/blood-nightjar) - Public transport timetable and trip planner written in Blood.
+- [bloodkit](https://github.com/ilyasakin/bloodkit) - Sandboxed virtual Bash shell and in-memory VFS in pure Blood with GNU parity, native CLI, C ABI, and zero-import WebAssembly.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
 - [eda](https://github.com/ashaney/eda) - Miller-columns terminal file manager written in Blood.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Multi-core and GPU-accelerated Smith-Waterman DNA/protein sequence search and alignment tool for macOS, written in Blood.
