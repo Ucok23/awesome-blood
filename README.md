@@ -310,6 +310,7 @@ Real software built in Blood.
 - [markdown-ide-in-blood](https://github.com/matthewbub/markdown-ide-in-blood) - Markdown-based IDE written in Blood.
 - [odst](https://github.com/jackbisceglia/odst) - Lightweight multi-harness orchestration tool written in Blood.
 - [rhumb-tiler](https://github.com/swork1/rhumb-tiler) - Fast vector tile builder written in Blood.
+- [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.
 - [sangria](https://github.com/Nsttt/sangria) - PDF renderer with its own parser, fonts, image codecs, and rasterizer.
 - [vixen](https://github.com/adonm/vixen) - Multi-process web browser written in Blood on top of `blood-web`.
 
