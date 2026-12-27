@@ -300,6 +300,7 @@ Keep your syntax razor-sharp.
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) - Emacs Tree-sitter major mode, Eglot LSP integration, and CLI workflow for Blood.
 - [blood-zed](https://github.com/WillCraig/blood-zed) - Community Zed extension adding syntax highlighting, LSP, tasks, and runnable tests.
 - [bloodier](https://github.com/onurceri/bloodier) - Unofficial code formatter, Test Explorer, and VS Code support for Blood.
+- [doom-blood](https://github.com/riccardomerolla/doom-blood) - Doom Emacs module with keybindings, language server setup, and environment checks for Blood, built on blood.el.
 - [ij-blood](https://github.com/jonnyzzz/ij-blood) - Unofficial Blood language support for IntelliJ-based IDEs.
 - [vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) - VS Code extension for the Blood programming language, with a language server and compiler diagnostics.
 
