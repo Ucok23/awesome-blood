@@ -250,6 +250,7 @@ Gzip, Deflate, and Zstandard are built right into [`std/compress`](https://githu
 
 Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into software from other worlds.
 
+- [Blood Anything](https://github.com/nazeeh111/blood-anything) - CLI that replays the same inputs against the original program and a Blood port to compare output and speed.
 - [blood-metal](https://github.com/0xZKnw/blood-metal) - Zero-unsafe typed Apple Metal compute bindings for Blood with C ABI, Rust/Python bridges, and GEMV roofline benchmarks.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted short-code peer-to-peer file transfer written in Blood with a lightweight Rust desktop window.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
