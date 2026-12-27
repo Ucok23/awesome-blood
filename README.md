@@ -314,6 +314,7 @@ Fresh plasma from the community.
 - [blood-earcut](https://github.com/lassenordahl/blood-earcut) - Polygon triangulation library, with holes, 3D polygons, and extrusion into meshes.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
+- [blood-mail](https://github.com/simciudev/blood-mail) - Email library with HTML templates, SMTP delivery, 11 provider APIs and an in-memory test outbox.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with real native views, run and built with Expo.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
