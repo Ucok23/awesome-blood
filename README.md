@@ -348,6 +348,7 @@ Fresh plasma from the community.
 
 Real software built in Blood.
 
+- [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor written in Blood.
 - [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, a port of actionlint, written in Blood.
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces.
