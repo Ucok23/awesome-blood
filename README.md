@@ -363,6 +363,7 @@ Real software built in Blood.
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run, written in Blood.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, a partial port of watchexec, written in Blood.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Sandboxed virtual Bash shell and in-memory VFS in pure Blood with GNU parity, native CLI, C ABI, and zero-import WebAssembly.
+- [BloodLoss](https://github.com/LevitateOS/blood) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back.
 - [BloodMesh](https://github.com/saahiyo/BloodMesh) - Reconstructs photos one shape at a time in the browser using a Blood search engine compiled to WebAssembly.
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) - HTML to video engine written in Blood that renders pages without a browser.
 - [bloodql](https://github.com/UrosNikolic/bloodql) - Database GUI for PostgreSQL, MySQL, SQLite, and ClickHouse on macOS and Linux, written in Blood.
