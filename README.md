@@ -342,6 +342,7 @@ Fresh plasma from the community.
 - [marrow (codepawl)](https://github.com/codepawl/marrow) - PyTorch-compatible tensor, autograd, neural network, optimizer, tokenizer, and .pt2 runtime in Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Character-level GPT trainer and sampler in pure, dependency-free Blood.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library with every method and type, long polling, webhooks, and files.
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Port of the Three.js r188 API to Blood on WebGPU, for the browser and native Linux. Early, in progress.
 - [uuid](https://github.com/superintelligenceco/uuid) - Zero-allocation RFC 9562 UUID (v4/v5/v7 + monotonic v7), ULID, and NanoID library for Blood.
 
 ## Community Applications & CLI Tools
