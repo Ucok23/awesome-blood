@@ -266,6 +266,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [marrow](https://github.com/Hona/marrow) - Standalone Minecraft mod loader written in Blood with fast startup, live reload, and headless testing.
 - [paint2blood](https://github.com/haalp/paint2blood) - Tool written in Blood that ports pure Python, Go, TypeScript, and Rust functions, checks each against the original, and benchmarks both.
 - [pgood](https://github.com/eeeebbbbrrrr/pgood) - Framework and tooling for writing PostgreSQL extensions in Blood.
+- [PicoFrame](https://github.com/viktor-silakov/picoframe) - Remote desktop for Apple Silicon Macs, with most of its WebRTC stack ported from TailRemote's C code.
 - [transfusion](https://github.com/AfkaraLP/transfusion) - Blood, sweat & Rust: an unofficial interpreter, linker, and WebAssembly compiler that runs public Blood projects.
 
 ## Toolchains & Experiments
