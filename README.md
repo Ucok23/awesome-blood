@@ -86,6 +86,7 @@ Built directly into the `blood` CLI (`blood guide <topic>`) and readable online:
 - [Official Examples](https://github.com/anomalyco/blood/blob/dev/examples/README.md) - Starter programs, EasyRacer structured-concurrency suite, streaming LLM gateway, and everyday backend apps (`todobackend`, `etl`, `webhook-hub`).
 - [Blood: The Complete Guide (`blood-book`)](https://github.com/grant-might/blood-book) - Community-written guidebook for learning the Blood programming language.
 - [bloodlings](https://github.com/matsilva/bloodlings) - Rustlings-style exercises for Blood, with 117 small exercises in 24 modules and a watch-mode runner.
+- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=ucok23-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-05) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
 
 ## First-Party CLI Tools
 
