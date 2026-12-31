@@ -251,6 +251,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [Blood Anything](https://github.com/nazeeh111/blood-anything) - CLI that replays the same inputs against the original program and a Blood port to compare output and speed.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt as one program, with the same 106 agent tools and data from treg.to.
 - [blood-metal](https://github.com/0xZKnw/blood-metal) - Zero-unsafe typed Apple Metal compute bindings for Blood with C ABI, Rust/Python bridges, and GEMV roofline benchmarks.
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted short-code peer-to-peer file transfer written in Blood with a lightweight Rust desktop window.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
