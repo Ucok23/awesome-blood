@@ -403,6 +403,7 @@ Real software built in Blood.
 - [undermind](https://github.com/eznix86/undermind) - Process manager that runs a Procfile and cron jobs from one binary, written in Blood.
 - [vixen](https://github.com/adonm/vixen) - Multi-process web browser written in Blood on top of `blood-web`.
 
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## Games & Demos
 
 Playful experiments, fluid sims, and literal drops of blood for mines.
