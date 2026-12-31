@@ -388,6 +388,7 @@ Real software built in Blood.
 - [gyrase](https://github.com/zaydiscold/gyrase) - Multi-core and GPU-accelerated Smith-Waterman DNA/protein sequence search and alignment tool for macOS, written in Blood.
 - [hemadoc](https://github.com/rbobillot/hemadoc) - Drop-in documentation site generator with themes and source-linked snippets, written in Blood.
 - [hemodock](https://github.com/AnonJon/hemodock) - Small native Docker app for macOS that comes with its own Linux engine.
+- [hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie.
 - [hemogram](https://github.com/AmanoTeam/hemogram) - Experimental Telegram MTProto client written in Blood.
 - [hird](https://github.com/aoprisan/hird/tree/main/blood) - Experimental shared task queue and memory for coding agents, with a CLI, terminal and web boards, and MCP and HTTP servers, reimplemented in Blood from the Rust original.
 - [LeakCheck](https://github.com/build-on-blood/bloodline) - Scans a document for secrets before it goes out, reporting line, kind, and column — never the secret itself.
