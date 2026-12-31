@@ -255,6 +255,7 @@ Ports, bold rewrites, and cross-ecosystem bridges — pumping fresh Blood into s
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted short-code peer-to-peer file transfer written in Blood with a lightweight Rust desktop window.
 - [bloodbond](https://github.com/irlserver/bloodbond) - SRTLA bonding sender rewritten in Blood as a drop-in replacement for `srtla_send`.
 - [bloodbuzz](https://github.com/jpowersdev/bloodbuzz) - Port of the HarfBuzz OpenType and AAT text shaping engine to Blood, for native and WebAssembly.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - One-program alternative to PostHog that works with PostHog's own SDKs and API.
 - [blu](https://github.com/cortesi/blu) - An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine.
 - [boodle](https://github.com/crqch/boodle) - Terminal client for Moodle ported from Noodle into Blood.
 - [bsoup](https://github.com/dallas-ng/bsoup) - Port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken.
