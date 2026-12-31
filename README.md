@@ -321,6 +321,7 @@ Fresh plasma from the community.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Email library with HTML templates, SMTP delivery, 15 provider APIs and an in-memory test outbox.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - Query SQL Server, call stored procedures and bulk-load rows over TDS 8.0.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with real native views, run and built with Expo.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode canonical decomposition (NFD) library for Blood.
 - [blood-oath](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps: passwords, sessions and GitHub sign-in in SQLite or PostgreSQL. Early, not for production.
