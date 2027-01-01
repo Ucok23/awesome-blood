@@ -393,6 +393,7 @@ Real software built in Blood.
 - [bloodshot](https://github.com/anomalyco/bloodshot) - Code-first film studio written in Blood, combining 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing.
 - [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT.
 - [bloodver](https://github.com/wezter96/bloodver) - Native SemVer release checker written in Blood.
+- [Cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 - [claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, written in Blood with an AppKit layer in Objective-C.
 - [clot](https://github.com/isthisben/clot) - Native macOS screen recorder and MCP server written in Blood and Objective-C.
 - [curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files.
