@@ -362,6 +362,7 @@ Fresh plasma from the community.
 - [simpulse](https://github.com/gernot-ohner/simpulse) - Discrete-event simulation library modelled on Python's SimPy, with its resources, events and interrupts, plus random-number streams, replications and confidence intervals.
 - [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) - Telegram Bot API library with every method and type, long polling, webhooks, and files.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) - Port of the Three.js r188 API to Blood on WebGPU, for the browser and native Linux, with full v1 API coverage.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Run a bounded group of workers or wait for many TCP connections on one event loop.
 - [uuid](https://github.com/superintelligenceco/uuid) - Zero-allocation RFC 9562 UUID (v4/v5/v7 + monotonic v7), ULID, and NanoID library for Blood.
 
 ## Community Applications & CLI Tools
