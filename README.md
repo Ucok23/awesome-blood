@@ -384,6 +384,7 @@ Real software built in Blood.
 - [blood-repocheck](https://github.com/yuseferi/blood-repocheck) - Checks workflows, Dockerfiles and Markdown links of a repository in one run, written in Blood.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) - Runs a command again whenever files change, a partial port of watchexec, written in Blood.
 - [bloodbank](https://github.com/wes/bloodbank) - Package index and docs site for Blood packages crawled from GitHub, with capability badges and API docs, written in Blood.
+- [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) - Web browser for Linux with built-in ad blocking, based on Hemoglobin.
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Sandboxed virtual Bash shell and in-memory VFS in pure Blood with GNU parity, native CLI, C ABI, and zero-import WebAssembly.
 - [BloodLoss](https://github.com/LevitateOS/bloodloss) - Tools of a Linux distribution where your own AI agent looks after the system, and a change that breaks it has a way back.
