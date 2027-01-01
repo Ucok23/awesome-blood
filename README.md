@@ -325,6 +325,7 @@ Fresh plasma from the community.
 - [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Pure-Blood internationalization library (`caps: []`, zero FFI, 0-import WebAssembly) with 10.5 ns zero-alloc plurals, exact currencies, dates, units, RTL, Unicode MessageFormat 2.0, and XSS-safe HTML.
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
+- [blood-libraries](https://github.com/DaGruMan/blood-libraries) - Six small libraries for searching notes, dice and random tables, finding names in text, autosave in blood-web, and generating people and maps.
 - [blood-mail](https://github.com/simciudev/blood-mail) - Email library with HTML templates, SMTP delivery, 15 provider APIs and an in-memory test outbox.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-mssql](https://github.com/culpritsql/blood-mssql) - Query SQL Server, call stored procedures and bulk-load rows over TDS 8.0.
