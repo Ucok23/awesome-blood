@@ -341,6 +341,7 @@ Fresh plasma from the community.
 - [bpe](https://github.com/superintelligenceco/bpe) - Pure-Blood `tiktoken`-compatible BPE tokenizer (`cl100k_base`, `o200k_base`, `r50k_base`) with parallel batch encoding and BPE training (6.5x-14.4x faster than Rust `tiktoken`).
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental framework for live web apps in the style of Elm, run on the server and kept in sync in every open tab.
 - [fibrin](https://tangled.org/rockorager.dev/fibrin) - HarfBuzz-compatible OpenType text shaping library written in Blood.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.
 - [hnsw](https://github.com/superintelligenceco/hnsw) - Pure-Blood SIMD-accelerated HNSW approximate nearest-neighbor vector index (`f32x4.fma` + `i8x16.sdot` SQ8, flat arenas, binary persistence).
 - [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - Allowlist HTML sanitizer that keeps scripts out of user content.
 - [ichor](https://github.com/MoonKraken/ichor) - Experimental full-stack web framework written in Blood, modeled after Leptos.
