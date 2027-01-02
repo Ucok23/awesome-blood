@@ -281,7 +281,7 @@ Languages, REPLs, parsers, and workbenches built to poke at the bloodstream.
 - [blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generate Blood bindings from a C header, and check hand-written ones against it.
 - [blood-factory](https://github.com/build-on-blood/blood-factory) - Starter factory that turns capability specs into compile-gated, byte-reproducible Blood artifacts.
 - [blood-hearth](https://github.com/OneNoted/blood-hearth) - WebAssembly workbench written in Blood.
-- [Blood Oath](https://github.com/komplexkonjugat/blood-oath) - Formal contract verifier and zero-dependency dependent-type proof kernel written in Blood that proves linked BIR functions or produces concrete failing inputs, with a Lean 4 and nanoda certified core.
+- [Bloath](https://github.com/komplexkonjugat/bloath) - Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel, proof-directed optimization, pure-Blood machine-code validation, and independent Lean 4 soundness proofs.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) - Unofficial interactive REPL for the Blood language.
 - [blood-shuttle](https://github.com/OneNoted/blood-shuttle) - Grammar toolkit and parser generator written in Blood.
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) - Scripting language with a bytecode compiler, stack machine, and diagnostics written in Blood.
