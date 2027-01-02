@@ -370,6 +370,7 @@ Real software built in Blood.
 
 - [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor written in Blood.
+- [Bleedvalve](https://github.com/codzz/bleedvalve) - Disk space map for Windows, macOS and Linux that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them.
 - [blood-actionlint](https://github.com/yuseferi/blood-actionlint) - Checks GitHub Actions workflow files, a port of actionlint, written in Blood.
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces.
 - [blood-etch](https://github.com/OneNoted/blood-etch) - Printed circuit board (PCB) design workshop written in Blood.
